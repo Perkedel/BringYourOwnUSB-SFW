@@ -6,6 +6,12 @@
 
     Every TMI you need, want, and never you don't (especially Dox-OSINTables like WiFi, Public IP, etc. etc.)
     `
+
+    Reference:
+    - https://github.com/fastfetch-cli/fastfetch/wiki/Configuration
+    - https://github.com/fastfetch-cli/fastfetch-wiki/blob/master/Json-Schema.md
+    - https://github.com/fastfetch-cli/fastfetch/wiki/Modules
+    - https://github.com/fastfetch-cli/fastfetch/tree/dev/presets/examples
   */
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
   "logo": {
