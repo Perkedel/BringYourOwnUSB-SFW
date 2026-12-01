@@ -1,0 +1,124 @@
+{
+  /*
+    JOELwindows7's Just Enough Fastfetch config!
+
+    Started from CachyOS' built-in & `fastfetch --gen-config`
+
+    Every TMI you need, want, and never you don't (especially Dox-OSINTables like WiFi, Public IP, etc. etc.)
+
+    Conservative version! Zed cold start crash whole graphic driver whole Linux, idk how to restart it, so I had to SysRq & REISUB
+    the whole fucking system lol!
+
+    Reference:
+    - https://github.com/fastfetch-cli/fastfetch/wiki/Configuration
+    - https://github.com/fastfetch-cli/fastfetch-wiki/blob/master/Json-Schema.md
+    - https://github.com/fastfetch-cli/fastfetch/wiki/Modules
+    - https://github.com/fastfetch-cli/fastfetch/tree/dev/presets/examples
+  */
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    //"type": "chafa",
+    //"source":"/home/joelwindows7/Gambar/Wallpaper/StartButton/OpenCX_Symbol_Color-Border.png",
+    //"width": 32,
+    //"height": 32
+  },
+  "display":{
+    "percent":{
+      //"type": 11,
+      "type": ["num","num-color","bar"],
+    },
+    "size":{
+      "binaryPrefix": "si",
+    },
+    "key":{
+      "type":"both",
+    },
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "bios",
+    "board",
+    "chassis",
+    "bootmgr",
+    "kernel",
+    "initsystem",
+    "uptime",
+    "loadavg",
+    "processes",
+    "packages",
+    "shell",
+    //"editor",
+    "display",
+    //"monitor",
+    //"brightness",
+    "lm",
+    "de",
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    //"terminalfont",
+    "terminaltheme",
+    //"terminalsize",
+    //"cpu",
+    {
+      "type":"cpu",
+      "temp":true,
+      "showPeCoreCount":true,
+    },
+    //"cpucache",
+    /*{
+      "type":"cpucache",
+      "compact":true,
+    },*/
+    //"cpuusage",
+    {
+      "type":"cpuusage",
+      //"separate":true,
+    },
+    //"gpu",
+    {
+      "type":"gpu",
+      "temp":true,
+      "driverSpecific":true,
+    },
+    //"codec",
+    "memory",
+    //"physicalmemory",
+    "swap",
+    //"disk",
+    {
+      "type":"disk",
+      "key":"Disk {index} `{name-link}` ({mountpoint-link}) - ({mount-from})",
+      //"format":"[{name}] {size-used} / {size-total} ({size-percentage} {size-percentage-bar}) - {filesystem} {?is-external}(external) {?}{/is-external}{/}{?is-readonly}(readonly) {?}{/is-readonly}{/}"
+      "showExternal":true,
+      //"showSubvolumes":true,
+    },
+    "battery",
+    "poweradapter",
+    //"sound",
+    //"mouse",
+    //"keyboard",
+    //"gamepad",
+    //"physicaldisk",
+    //"localip",
+    {
+      "type":"localip",
+      //"showIpv6":true,
+      "showSpeed":true,
+      "showFlags":true,
+    },
+    "datetime",
+    "locale",
+    //"player",
+    //"media",
+    "break",
+    "colors"
+  ]
+}
