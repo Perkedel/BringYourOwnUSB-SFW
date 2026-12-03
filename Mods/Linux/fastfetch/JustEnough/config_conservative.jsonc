@@ -63,7 +63,7 @@
     "font",
     "cursor",
     "terminal",
-    //"terminalfont",
+    "terminalfont",
     "terminaltheme",
     //"terminalsize",
     //"cpu",
