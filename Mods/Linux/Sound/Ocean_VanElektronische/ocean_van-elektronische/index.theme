@@ -1,0 +1,9 @@
+[Sound Theme]
+Name=Ocean (Van Elektronische)
+Comment=Edited KDE's Ocean Sound Theme for Van Elektronische / OpenCX
+Inherits=ocean
+Directories=stereo
+Example=theme-demo
+
+[stereo]
+OutputProfile=stereo
